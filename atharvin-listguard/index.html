@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AtharvIN | Your IPO Journey, Protected Beyond the Listing</title>
+  <meta name="description" content="AtharvIN InsurTech Prototype for GIFT City Presentation. Optional listing-loss protection integrated into the IPO application journey." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- Mobile backdrop -->
+    <div id="sidebar-backdrop" class="sidebar-backdrop" aria-hidden="true"></div>
+
+    <!-- Persistent Left Sidebar -->
+    <aside id="sidebar" class="sidebar" aria-label="Main navigation">
+      <div class="sidebar-brand">
+        <a href="#home" class="brand-link" data-nav="home">
+          <div class="brand-logo" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="lgShield" x1="4" y1="2" x2="32" y2="34" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#1D4ED8" />
+                  <stop offset="100%" stop-color="#0D9488" />
+                </linearGradient>
+              </defs>
+              <path d="M18 3L5.5 7.8V17.4C5.5 25.1 10.8 31.3 18 33.5C25.2 31.3 30.5 25.1 30.5 17.4V7.8L18 3Z" fill="url(#lgShield)"/>
+              <path d="M18 9L11.5 23.5H14.8L16.2 20.1H19.8L21.2 23.5H24.5L18 9ZM17.1 17.5L18 15.1L18.9 17.5H17.1Z" fill="white"/>
+              <path d="M21.8 11.2L26 9.6L24.9 13.8" stroke="#99F6E4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div class="brand-text">
+            <span class="brand-name">Atharv<span class="brand-in">IN</span></span>
+            <span class="brand-sub">IPO Protection</span>
+          </div>
+        </a>
+        <button id="sidebar-collapse-btn" class="icon-btn sidebar-toggle-btn" title="Collapse sidebar" aria-label="Collapse sidebar">
+          <span id="collapse-icon-slot"></span>
+        </button>
+      </div>
+
+      <nav class="sidebar-nav" id="sidebar-nav"></nav>
+
+      <div class="sidebar-footer">
+        <div class="sidebar-gift-badge">
+          <span class="gift-dot"></span>
+          <span class="gift-text">GIFT City Prototype</span>
+        </div>
+        <button class="sidebar-user" data-nav="settings" title="Account settings">
+          <div class="avatar avatar-sm" id="sidebar-avatar"><img src="assets/rahul-patel.jpg" alt="Rahul Patel" class="avatar-img" /></div>
+            <div class="sidebar-user-info">
+              <span class="sidebar-user-name" id="sidebar-user-name">Rahul Patel</span>
+            <span class="sidebar-user-role">Retail Investor · Demo</span>
+          </div>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <div class="main-wrapper">
+      <!-- Top Header -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <button id="mobile-menu-btn" class="icon-btn mobile-only" aria-label="Open menu">
+            <span id="mobile-menu-icon-slot"></span>
+          </button>
+          <div class="topbar-greeting">
+            <div class="topbar-title-row">
+              <h1 id="topbar-title" class="topbar-title">Welcome back, Rahul</h1>
+              <span class="demo-pill" title="Illustrative prototype data only — no real transactions or policies">
+                <span class="demo-pill-dot"></span>
+                Demo Data
+              </span>
+            </div>
+            <p id="topbar-subtitle" class="topbar-subtitle"></p>
+          </div>
+        </div>
+
+        <div class="topbar-right">
+          <div class="global-search" id="global-search-wrapper">
+            <span class="search-icon-slot" id="global-search-icon"></span>
+            <input type="text" id="global-search-input" placeholder="Search IPOs, holdings, claims..." autocomplete="off" aria-label="Search platform" />
+            <div id="global-search-results" class="search-dropdown hidden"></div>
+          </div>
+
+          <button id="demo-mode-btn" class="btn-demo-mode" title="Open Interactive 15-Step Demo Journey">
+            <span id="demo-mode-icon"></span>
+            <span class="demo-btn-label">Demo Mode</span>
+            <span id="demo-step-counter" class="demo-step-badge">1/15</span>
+          </button>
+
+          <div class="notif-wrapper">
+            <button id="notif-btn" class="icon-btn topbar-icon-btn" aria-label="Notifications" title="Notifications">
+              <span id="notif-icon-slot"></span>
+              <span id="notif-dot" class="notif-dot hidden"></span>
+            </button>
+            <div id="notif-dropdown" class="notif-dropdown hidden"></div>
+          </div>
+
+          <button class="profile-chip" data-nav="settings" title="Profile & Settings">
+            <div class="avatar avatar-sm" id="header-avatar"><img src="assets/rahul-patel.jpg" alt="Rahul Patel" class="avatar-img" /></div>
+            <span class="profile-chip-name" id="header-user-name">Rahul Patel</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Disclaimer strip (subtle, investor-safe) -->
+      <div class="prototype-banner" id="prototype-banner">
+        <div class="prototype-banner-inner">
+          <span id="banner-info-icon"></span>
+          <span><strong>Illustrative Presentation Prototype:</strong> All IPOs, figures, historical charts, premiums, and claims are simulated demo data for the GIFT City showcase. Not an actual insurance policy or SEBI/IRDAI filing.</span>
+        </div>
+        <button id="banner-dismiss-btn" class="banner-close" aria-label="Dismiss notice">✕</button>
+      </div>
+
+      <!-- Page Viewport -->
+      <main id="page-content" class="page-content" tabindex="-1"></main>
+
+      <footer class="app-footer">
+        <div class="footer-left">
+          <strong>AtharvIN</strong> · Protection Concept · Designed for GIFT City, Gujarat, India Showcase
+        </div>
+        <div class="footer-right">
+          Frontend simulation only · No real banking, Demat, PAN, exchange, or insurer connections
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <!-- Interactive Demo Journey Drawer -->
+  <div id="demo-drawer" class="demo-drawer hidden" aria-label="Demo journey guide"></div>
+
+  <!-- Global Modal Root -->
+  <div id="modal-root" class="modal-root hidden" role="dialog" aria-modal="true"></div>
+
+  <!-- Floating Chart Tooltip -->
+  <div id="chart-tooltip" class="chart-tooltip hidden" role="tooltip"></div>
+
+  <!-- Toast Container -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <!-- Scripts (Classic order for zero-CORS file:// compatibility) -->
+  <script src="js/icons.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/pages-core.js"></script>
+  <script src="js/pages-account.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
